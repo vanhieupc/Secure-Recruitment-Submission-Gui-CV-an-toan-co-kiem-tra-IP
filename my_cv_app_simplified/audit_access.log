@@ -1,0 +1,56 @@
+2026-07-05 22:46:51,799 - INFO - 127.0.0.1 - - [05/Jul/2026 22:46:51] "GET / HTTP/1.1" 200 -
+2026-07-05 22:47:02,506 - INFO - CV Tải lên thành công: Candidate 7c212273-0b90-5532-bf58-4e238256d0a0 cho Job Dev-2026. File ID: a01853229246c9ce0931968db8ab4cef
+2026-07-05 22:47:02,507 - INFO - 127.0.0.1 - - [05/Jul/2026 22:47:02] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-05 22:47:13,903 - INFO - 127.0.0.1 - - [05/Jul/2026 22:47:13] "GET / HTTP/1.1" 200 -
+2026-07-05 22:48:02,029 - INFO - HR tải CV thành công: File ID a01853229246c9ce0931968db8ab4cef bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:48:02,029 - INFO - 127.0.0.1 - - [05/Jul/2026 22:48:02] "GET /download_cv/a01853229246c9ce0931968db8ab4cef?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-05 22:48:32,402 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.15.22.102:5000
+2026-07-05 22:48:32,402 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-05 22:48:32,408 - INFO -  * Restarting with stat
+2026-07-05 22:48:32,800 - WARNING -  * Debugger is active!
+2026-07-05 22:48:32,802 - INFO -  * Debugger PIN: 451-530-879
+2026-07-05 22:48:36,784 - INFO - 127.0.0.1 - - [05/Jul/2026 22:48:36] "GET / HTTP/1.1" 200 -
+2026-07-05 22:50:11,016 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev-2026. File ID: b87b3660e8439e3b1d8d4ed88ddf4218
+2026-07-05 22:50:11,018 - INFO - 127.0.0.1 - - [05/Jul/2026 22:50:11] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-05 22:50:34,153 - INFO - 127.0.0.1 - - [05/Jul/2026 22:50:34] "GET / HTTP/1.1" 200 -
+2026-07-05 22:50:41,031 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev-2026. File ID: 18ebdfeafbad9c14b88b70062ff1c45d
+2026-07-05 22:50:41,031 - INFO - 127.0.0.1 - - [05/Jul/2026 22:50:41] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-05 22:51:02,084 - INFO - HR tải CV thành công: File ID 18ebdfeafbad9c14b88b70062ff1c45d bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:51:02,084 - INFO - 127.0.0.1 - - [05/Jul/2026 22:51:02] "GET /download_cv/18ebdfeafbad9c14b88b70062ff1c45d?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-05 22:51:26,543 - INFO - 127.0.0.1 - - [05/Jul/2026 22:51:26] "GET / HTTP/1.1" 200 -
+2026-07-05 22:53:13,268 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev-2026. File ID: 330d4aaa099fe50136765c0510c7c952
+2026-07-05 22:53:13,268 - INFO - 127.0.0.1 - - [05/Jul/2026 22:53:13] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-05 22:53:17,183 - INFO - HR tải CV thành công: File ID 330d4aaa099fe50136765c0510c7c952 bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:53:17,183 - INFO - 127.0.0.1 - - [05/Jul/2026 22:53:17] "GET /download_cv/330d4aaa099fe50136765c0510c7c952?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-05 22:53:41,135 - INFO - HR tải CV thành công: File ID 330d4aaa099fe50136765c0510c7c952 bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:53:41,135 - INFO - 127.0.0.1 - - [05/Jul/2026 22:53:41] "GET /download_cv/330d4aaa099fe50136765c0510c7c952?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-05 22:54:39,996 - INFO - 127.0.0.1 - - [05/Jul/2026 22:54:39] "GET / HTTP/1.1" 200 -
+2026-07-05 22:54:41,251 - INFO - 127.0.0.1 - - [05/Jul/2026 22:54:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-05 22:55:34,789 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev. File ID: c9a5446c8d0bb15eeecf3f07cec22b03
+2026-07-05 22:55:34,791 - INFO - 127.0.0.1 - - [05/Jul/2026 22:55:34] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-05 22:55:38,784 - INFO - HR tải CV thành công: File ID c9a5446c8d0bb15eeecf3f07cec22b03 bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:55:38,785 - INFO - 127.0.0.1 - - [05/Jul/2026 22:55:38] "GET /download_cv/c9a5446c8d0bb15eeecf3f07cec22b03?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-05 22:55:44,029 - INFO - HR tải CV thành công: File ID c9a5446c8d0bb15eeecf3f07cec22b03 bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:55:44,030 - INFO - 127.0.0.1 - - [05/Jul/2026 22:55:44] "GET /download_cv/c9a5446c8d0bb15eeecf3f07cec22b03?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-05 22:55:58,240 - INFO - HR tải CV thành công: File ID 18ebdfeafbad9c14b88b70062ff1c45d bằng Token HR_SECURE_TOKEN_2026
+2026-07-05 22:55:58,240 - INFO - 127.0.0.1 - - [05/Jul/2026 22:55:58] "GET /download_cv/18ebdfeafbad9c14b88b70062ff1c45d?token=HR_SECURE_TOKEN_2026 HTTP/1.1" 200 -
+2026-07-06 00:38:38,100 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.15.22.102:5000
+2026-07-06 00:38:38,100 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-06 00:38:38,100 - INFO -  * Restarting with stat
+2026-07-06 00:38:38,449 - WARNING -  * Debugger is active!
+2026-07-06 00:38:38,450 - INFO -  * Debugger PIN: 451-530-879
+2026-07-06 00:41:00,937 - INFO - 127.0.0.1 - - [06/Jul/2026 00:41:00] "GET / HTTP/1.1" 200 -
+2026-07-06 00:41:08,078 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev-2026. File ID: dc4c8615594afffe29186346f7c092eb
+2026-07-06 00:41:08,078 - INFO - 127.0.0.1 - - [06/Jul/2026 00:41:08] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-06 00:41:18,469 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev-2026. File ID: 6ec4bf86483f47184765739cbe2d273b
+2026-07-06 00:41:18,470 - INFO - 127.0.0.1 - - [06/Jul/2026 00:41:18] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-06 00:41:28,668 - INFO - CV Tải lên thành công: Candidate 7c212273-0b90-5532-bf58-4e238256d0a0 cho Job Dev-2026. File ID: 77af2364c4abbc6e3db039844c5e9de3
+2026-07-06 00:41:28,669 - INFO - 127.0.0.1 - - [06/Jul/2026 00:41:28] "POST /upload_cv HTTP/1.1" 200 -
+2026-07-06 00:41:36,471 - INFO - CV Tải lên thành công: Candidate 9a8faa2d-5083-58d6-adf6-ad54ada6ff47 cho Job Dev-2026. File ID: db608d11ab1d30ba9b9cfec50da45ff1
+2026-07-06 00:41:36,471 - INFO - 127.0.0.1 - - [06/Jul/2026 00:41:36] "POST /upload_cv HTTP/1.1" 200 -
